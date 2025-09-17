@@ -1,6 +1,6 @@
 module.exports = {
   siteMetadata: {
-    title: `Gatsby Sydney Ecommerce Theme`,
+    title: `Executive ADHD program`,
     siteUrl: `https://jamm.matter.design`,
   },
   plugins: [],
